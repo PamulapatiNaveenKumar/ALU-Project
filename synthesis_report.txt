@@ -1,0 +1,37 @@
+ALU PROJECT - SYNTHESIS REPORT
+
+Project Name: 4-Bit ALU Design
+Design Language: Verilog HDL
+Top Module: alu
+Synthesis Tool: Yosys
+
+1. DESIGN OPERATIONS
+
+- Addition
+- Subtraction
+- AND
+- OR
+- XOR
+- Shift Left
+- Shift Right
+
+2. STATUS FLAGS
+
+- Carry Flag
+- Zero Flag
+- Overflow Flag
+
+3. SYNTHESIS PROCESS
+
+- Read Verilog Design
+- Check Design Hierarchy
+- Perform RTL Synthesis
+- Generate Cell Statistics
+
+4. SYNTHESIS RESULTS
+   Status: Pending actual Yosys execution
+
+Total Number of Cells: Not yet measured
+
+5. CONCLUSION
+   The 4-bit ALU design is prepared for RTL synthesis using Yosys. Actual synthesis statistics will be added after running the synthesis process.
