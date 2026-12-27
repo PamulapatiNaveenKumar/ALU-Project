@@ -1,0 +1,20 @@
+ALU PROJECT - CELL COUNT REPORT
+
+Design: 4-bit ALU
+Language: Verilog HDL
+Synthesis Tool: Yosys
+
+Operations:
+1. Addition
+2. Subtraction
+3. AND
+4. OR
+5. XOR
+6. Shift Left
+7. Shift Right
+
+Total Number of Cells:
+[Add actual Yosys cell count here]
+
+Synthesis Status:
+Pending
